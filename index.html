@@ -40,7 +40,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-siz
 <div id="root"></div>
 <script>
 // Paste your Cloudflare Worker address between the quotes.
-const API_URL='';
+const API_URL='https://crewmark.aarusharcade3.workers.dev/';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const agent=(id,name,job,sample)=>({id,name,job,sample,tasks:[],fired:false});
